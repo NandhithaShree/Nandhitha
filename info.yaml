@@ -5,7 +5,7 @@ project:
   author:       "Nandhitha"
   description:  "A cute sunset with moving clouds"
   language:     "Verilog"
-  clock_hz:     25175000
+  clock_hz:     25000000
   tiles: "1x1"
 
   # Your top module name must start with "tt_um_". Make it unique by including your github username:
