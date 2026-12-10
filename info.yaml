@@ -1,15 +1,15 @@
 
 # Tiny Tapeout project information
 project:
-  title:        Sunset Visual Tapeout Project
-  author:       Nandhitha
-  description:  A cute sunset with moving clouds
-  language:     Verilog
-  clock_hz:     25175000
-  tiles: 1x1
+  title:        "Sunset Visual Tapeout Project"
+  author:       "Nandhitha"
+  description:  "A cute sunset with moving clouds"
+  language:     "Verilog"
+  clock_hz:     "25175000"
+  tiles: "1x1"
 
   # Your top module name must start with "tt_um_". Make it unique by including your github username:
-  top_module:  tt_um_NandhithaShree_sunset
+  top_module:  "tt_um_NandhithaShree_sunset"
   
   # List your project's source files here. Source files must be in ./src and you must list each source file separately, one per line:
   source_files:
