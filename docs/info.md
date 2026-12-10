@@ -9,11 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+The project generates an animated sunset landscape using VGA output, featuring a dithered sky, stars, a striped sun, moving clouds and three layers of mountains. A frame counter moves the landscape layers at different speeds to create a parallax effect. The design uses simple arithmetic and combinational logic without multipliers or dividers.
 
 ## How to test
 
-Explain how to use your project
+Connect a TinyVGA PMOD to a VGA-compatible monitor and reset the design. Observe the animated sunset landscape and the movement of the clouds and mountains. Toggle `ui_in[1:0]` between `00`, `01`, `10` and `11` to switch between four different colour schemes.
 
 ## External hardware
 
